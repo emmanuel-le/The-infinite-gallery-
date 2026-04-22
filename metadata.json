@@ -1,0 +1,6 @@
+{
+  "name": "Artheia: The Infinite Gallery",
+  "description": "An immersive 3D cinematic journey through high-resolution generative art and evolving fictional narratives. Built with React Three Fiber.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["3D Rendering", "Generative Art Showcase", "Cinematic Storytelling"]
+}
